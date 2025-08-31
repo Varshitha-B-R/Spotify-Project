@@ -1,0 +1,105 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #121212;
+    color: #fff;
+    text-align: center;
+    padding: 40px;
+}
+
+/* Heading */
+h1 {
+    font-size: 2.5rem;
+    color: #1DB954; 
+    margin-bottom: 20px;
+    position:absolute;
+    left: 560px;
+}
+
+.logo {
+    width: 300px;
+    margin: 20px auto;
+    position:relative;
+    top:50px;
+    border-radius: 20px;
+    box-shadow: #0da944 2px 2px 2px;
+   
+}
+
+/* Button container */
+div {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position:relative;
+    top:20px;
+    
+}
+
+/* Buttons */
+button {
+    background: #1DB954;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+button i {
+    font-size: 20px;
+    color: #fff;
+}
+
+button:hover {
+    background: #1ed760; 
+    transform: scale(1.1);
+}
+
+
+input[type="text"] {
+    padding: 12px 15px;
+    width: 60%;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    margin-top: 25px;
+    font-size: 1rem;
+    background: #282828;
+    color: #fff;
+    position: relative;
+    top: 40px;;
+    transition: transform 0.3s ease, border 0.3s ease;
+}
+
+input[type="text"]::placeholder {
+    color: #aaa;
+}
+input[type="text"]:focus {
+    border: #1ed760 2px solid;
+     transform: scale(1.05);
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 1.1rem;
+}
+
+#result a {
+    color: #1DB954;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#result a:hover {
+    text-decoration: underline;
+}
+
