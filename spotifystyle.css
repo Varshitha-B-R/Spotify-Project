@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -13,7 +12,6 @@ body {
     padding: 40px;
 }
 
-/* Heading */
 h1 {
     font-size: 2.5rem;
     color: #1DB954; 
@@ -32,7 +30,7 @@ h1 {
    
 }
 
-/* Button container */
+
 div {
     margin-top: 30px;
     display: flex;
@@ -43,7 +41,6 @@ div {
     
 }
 
-/* Buttons */
 button {
     background: #1DB954;
     border: none;
